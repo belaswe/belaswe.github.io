@@ -122,6 +122,41 @@ nav a:hover { color: var(--text); }
 .site-footer { border-top: 1px solid var(--line); margin-top: 64px; padding: 24px 0; color: var(--muted); font-size: .88rem; }
 .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
+/* Navigation: current page */
+nav a[aria-current="page"] { color: var(--text); border-bottom: 1px solid var(--accent); }
+
+/* Home: intro and work cards */
+.hero h1 { font-size: clamp(1.6rem, 4.2vw, 2.15rem); font-weight: 600; margin-bottom: .8em; }
+.cards { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 1.2em; }
+@media (min-width: 680px) { .cards { grid-template-columns: 3fr 2fr; } }
+.card {
+  display: block; text-decoration: none; color: var(--text);
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px;
+  transition: border-color .15s;
+}
+.card:hover { border-color: var(--accent); }
+.card-main { border-top: 3px solid var(--accent); }
+.card p { color: var(--muted); font-size: .95rem; }
+.card-label { font-style: italic; color: var(--muted); font-size: .9rem; display: block; margin-bottom: .4em; }
+.card-more { color: var(--accent); font-size: .92rem; }
+.news { list-style: none; padding: 0; margin: 0; }
+.news li { padding: 6px 0; display: flex; gap: 14px; }
+.news .date { color: var(--muted); font-family: var(--sans); font-size: .82rem; min-width: 5.5em; padding-top: .25em; }
+
+/* Projects, publications, CV */
+.project { padding: 20px 0; border-bottom: 1px solid var(--line); }
+.project:last-child { border-bottom: none; }
+.project .where { color: var(--muted); font-style: italic; font-size: .95rem; }
+.pubs { padding-left: 1.2em; margin: 0 0 1.5em; }
+.pubs li { margin-bottom: .8em; font-size: .95rem; }
+.pubs .venue { color: var(--muted); }
+h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: italic; font-weight: 400; }
+.timeline { list-style: none; padding: 0; margin: 0; }
+.timeline li { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding: 8px 0; }
+.timeline .when { color: var(--muted); font-family: var(--sans); font-size: .85rem; padding-top: .2em; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+.tags li { font-family: var(--sans); font-size: .82rem; border: 1px solid var(--line); padding: 3px 10px; border-radius: var(--radius); }
+
 /* Legal pages */
 .legal { padding-top: 48px; }
 .legal h2 { font-size: 1.15rem; margin-top: 1.6em; border-bottom: none; }
