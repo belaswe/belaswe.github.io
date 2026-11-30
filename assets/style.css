@@ -157,6 +157,13 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
 .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
 .tags li { font-family: var(--sans); font-size: .82rem; border: 1px solid var(--line); padding: 3px 10px; border-radius: var(--radius); }
 
+/* Video series plan */
+.series { list-style: none; padding: 0; margin: 0 0 1.5em; }
+.series li { display: grid; grid-template-columns: 3.5em 1fr auto; gap: 12px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+.series li:last-child { border-bottom: none; }
+.series .vnum { color: var(--accent); font-weight: 700; }
+.series .status { white-space: nowrap; }
+
 /* Legal pages */
 .legal { padding-top: 48px; }
 .legal h2 { font-size: 1.15rem; margin-top: 1.6em; border-bottom: none; }
