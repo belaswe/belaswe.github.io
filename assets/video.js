@@ -24,8 +24,9 @@ document.querySelectorAll('.yt').forEach(function (box) {
   btn.className = 'yt-button';
   btn.type = 'button';
   btn.setAttribute('aria-label', 'Play video: ' + title);
+  // The notice sits in a bar along the bottom edge, so it does not cover the picture.
   btn.innerHTML = '<span class="play"></span>' + (id
-    ? '<small>Clicking loads the video from YouTube (Google). Their privacy policy applies.</small>'
+    ? '<span class="yt-note">Clicking loads the video from YouTube (Google). Their privacy policy applies.</span>'
     : '');
 
   btn.addEventListener('click', function () {
