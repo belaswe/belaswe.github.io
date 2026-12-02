@@ -231,6 +231,23 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
   .series .status { grid-column: 2; justify-self: start; }
 }
 
+/* Home: two ways onward after the film */
+.onward { display: grid; gap: 14px; grid-template-columns: 1fr; margin-top: 2.2em; }
+@media (min-width: 680px) { .onward { grid-template-columns: 1fr 1fr; } }
+.onward a {
+  display: block; text-decoration: none; color: var(--text);
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px 17px;
+  transition: border-color .15s;
+}
+.onward a:hover, .onward a:focus-visible { border-color: var(--accent); }
+.onward .len {
+  display: block; font-family: var(--sans); font-size: .72rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin-bottom: .35em;
+}
+.onward strong { display: block; font-size: 1.08rem; margin-bottom: .25em; }
+.onward strong::after { content: " →"; color: var(--accent); font-weight: 400; }
+.onward span:last-child { display: block; color: var(--muted); font-size: .92rem; }
+
 /* The series as one list: part, what to watch, what to read */
 .parts { list-style: none; padding: 0; margin: 1.1em 0 0; border-top: 1px solid var(--text); }
 .parts li {
@@ -250,6 +267,7 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
 .parts .ptitle small { display: block; color: var(--muted); font-size: .85rem; }
 .parts .pwatch, .parts .pread { font-family: var(--sans); font-size: .8rem; color: var(--muted); }
 .parts .pread small { display: block; font-size: .74rem; }
+.parts + .note { margin-top: 1em; }
 @media (max-width: 720px) {
   .parts li { grid-template-columns: 3.2em minmax(0, 1fr); }
   .parts .head { display: none; }
