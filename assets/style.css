@@ -231,6 +231,36 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
   .series .status { grid-column: 2; justify-self: start; }
 }
 
+/* The series as one list: part, what to watch, what to read */
+.parts { list-style: none; padding: 0; margin: 1.1em 0 0; border-top: 1px solid var(--text); }
+.parts li {
+  display: grid; grid-template-columns: 3em minmax(0, 1fr) 6em 7.4em; gap: 3px 14px;
+  align-items: baseline; padding: 11px 0; border-bottom: 1px solid var(--line);
+}
+.parts li:last-child { border-bottom-color: var(--text); }
+.parts .head { padding: 6px 0; }
+.parts .head span {
+  font-family: var(--sans); font-size: .7rem; font-weight: 600; text-transform: uppercase;
+  letter-spacing: .06em; color: var(--muted);
+}
+.parts .pnum { color: var(--accent); font-weight: 700; }
+.parts .pnum.start { font-family: var(--sans); font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.parts .ptitle a { color: var(--text); font-weight: 600; text-decoration-color: var(--line); }
+.parts .ptitle a:hover { text-decoration-color: var(--accent); }
+.parts .ptitle small { display: block; color: var(--muted); font-size: .85rem; }
+.parts .pwatch, .parts .pread { font-family: var(--sans); font-size: .8rem; color: var(--muted); }
+.parts .pread small { display: block; font-size: .74rem; }
+@media (max-width: 720px) {
+  .parts li { grid-template-columns: 3.2em minmax(0, 1fr); }
+  .parts .head { display: none; }
+  .parts .pwatch, .parts .pread { grid-column: 2; }
+  .parts .pwatch:empty, .parts .pread:empty { display: none; }
+  .parts .pwatch::before { content: "Watch: "; }
+  .parts .pread::before { content: "Read: "; }
+  .parts .pread small { display: inline; }
+  .parts .pread small::before { content: " · "; }
+}
+
 /* Legal pages */
 .legal { padding-top: 48px; }
 .legal h2 { font-size: 1.15rem; margin-top: 1.6em; border-bottom: none; }
