@@ -1,13 +1,13 @@
-/* Style B, "classic academic": serif text, paper tone, dark red accent.
+/* Style B, "classic academic": serif text, cool white, ink blue accent.
    System fonts only (no external requests). */
 :root {
-  --bg: #fdfcf8;
-  --surface: #fdfcf8;
-  --text: #222222;
-  --muted: #555555;
-  --line: #ddd8cc;
-  --accent: #8b2323;
-  --accent-soft: #f4e9e4;
+  --bg: #fbfcfd;
+  --surface: #fbfcfd;
+  --text: #1b2027;
+  --muted: #535c68;
+  --line: #d9dee5;
+  --accent: #1d4273;
+  --accent-soft: #e8eef6;
   --todo: #b45309;
   --todo-bg: #fff4e5;
   --radius: 2px;
@@ -17,13 +17,13 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1a1917;
-    --surface: #1a1917;
-    --text: #e8e4dc;
-    --muted: #a9a397;
-    --line: #38352f;
-    --accent: #e08a7a;
-    --accent-soft: #3a2622;
+    --bg: #12161c;
+    --surface: #12161c;
+    --text: #e6e9ee;
+    --muted: #a0a9b6;
+    --line: #2a323e;
+    --accent: #8fb6ea;
+    --accent-soft: #1c2a3e;
     --todo: #f5b25c;
     --todo-bg: #33270f;
   }
