@@ -6,6 +6,10 @@
   <title>About · Bela Schulte Westhoff</title>
   <meta name="description" content="Background, engineering projects and publications of Bela Schulte Westhoff.">
   <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // The engineering projects moved to their own page in December 2026: send old links on.
+    if (location.hash === "#engineering") location.replace("applied.html");
+  </script>
 </head>
 <body>
 
@@ -13,6 +17,7 @@
   <div class="wrap header-inner">
     <a class="brand" href="index.html">Bela Schulte Westhoff</a>
     <nav>
+      <a href="index.html">Home</a>
       <a href="research.html">Research</a>
       <a href="about.html" aria-current="page">About</a>
       <a href="index.html#contact">Contact</a>
@@ -28,7 +33,7 @@
     <!-- Photo: to change it, replace assets/photo/bela.jpg (a square picture). -->
     <img class="portrait portrait-about" src="assets/photo/bela.jpg" alt="Portrait of Bela Schulte Westhoff" width="480" height="480">
     <p>
-      I studied physical engineering and worked on mechatronic systems, from
+      I studied physical engineering and worked on <a href="applied.html">mechatronic systems</a>, from
       electromagnetic actuators to HVAC control: modelling how fields, mechanics
       and heat couple, designing controllers, and writing the software that runs them.
       Along the way I kept returning to a question that macroscopic electrodynamics
@@ -36,7 +41,7 @@
       fields carry inside matter, and how do they act on it? The literature offers
       several well-argued answers, and I wanted to understand why they differ.
       Following that question led to a five-paper series,
-      <a href="research.html"><em>The Mechanics of Macroscopic Electrodynamics</em></a>,
+      <a href="research.html#series"><em>The Mechanics of Macroscopic Electrodynamics</em></a>,
       which proposes a way to resolve it.
     </p>
   </section>
@@ -45,9 +50,9 @@
     <h2>Background</h2>
     <!-- TODO: years and position titles; degree, university and years; tools and programming languages. -->
     <ul class="plain">
-      <li><strong>The Mechanics of Macroscopic Electrodynamics</strong>: independent research, five-paper series. <a href="research.html">More</a></li>
-      <li><strong>TU Berlin, Hermann-Rietschel-Institut</strong>: gain-scheduled control of HVAC heat exchangers.</li>
-      <li><strong>TU Berlin, EMK</strong>: electromagnetic linear drives and actuated EDM tool electrodes.</li>
+      <li><strong>The Mechanics of Macroscopic Electrodynamics</strong>: independent research, five-paper series. <a href="research.html#series">More</a></li>
+      <li><strong>TU Berlin, Hermann-Rietschel-Institut</strong>: gain-scheduled control of HVAC heat exchangers. <a href="applied.html#hvac">More</a></li>
+      <li><strong>TU Berlin, EMK</strong>: electromagnetic linear drives and actuated EDM tool electrodes. <a href="applied.html#linear-drives">More</a></li>
       <li><strong>Studies</strong>: physical engineering.</li>
     </ul>
     <ul class="tags">
@@ -59,50 +64,6 @@
       <li>Thermodynamics</li>
       <li>Application software</li>
     </ul>
-  </section>
-
-  <section id="engineering" class="wrap section">
-    <h2>Engineering projects</h2>
-    <p>
-      Applied multiphysics: building models of coupled electromagnetic, mechanical
-      and thermal systems, designing controllers for them, and writing the software
-      that runs them on real hardware.
-    </p>
-
-    <article class="project">
-      <h3>Gain-scheduled control of HVAC heat exchangers</h3>
-      <p class="where">TU Berlin, Hermann-Rietschel-Institut, with K. Tawackolian and M. Kriegel · 2025–2026</p>
-      <p>
-        Non-linear control of heat exchangers in heating, ventilation and air
-        conditioning: valve characterization and system identification as the
-        basis for gain-scheduled controllers.
-      </p>
-      <!-- TODO: 1–2 sentences on own contribution; optional picture -->
-    </article>
-
-    <article class="project">
-      <h3>Miniaturized electromagnetic linear drives</h3>
-      <p class="where">TU Berlin, with J. Maas · 2021–2024</p>
-      <p>
-        Design of miniaturized tubular linear motors with permanent-magnetic weight
-        compensation, and their modelling and control with two-phase current excitation.
-      </p>
-      <!-- TODO: 1–2 sentences on own contribution; picture from the Actuators paper (CC BY) -->
-      <p class="meta">
-        Key paper: <a href="https://doi.org/10.3390/act13030107">Design of an Electromagnetic Linear Drive with Permanent Magnetic Weight Compensation</a>,
-        <em>Actuators</em> 13, 107 (2024)
-      </p>
-    </article>
-
-    <article class="project">
-      <h3>Actuated tool electrodes for sinking EDM</h3>
-      <p class="where">TU Berlin, with E. Uhlmann and J. Maas · 2021–2022</p>
-      <p>
-        Segmented, actuated tool electrodes for variable shaping in sinking electrical
-        discharge machining: concept and process behaviour.
-      </p>
-      <!-- TODO: 1–2 sentences on own contribution; optional picture -->
-    </article>
   </section>
 
   <section id="publications" class="wrap section">

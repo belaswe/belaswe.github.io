@@ -13,6 +13,7 @@
   <div class="wrap header-inner">
     <a class="brand" href="index.html">Bela Schulte Westhoff</a>
     <nav>
+      <a href="index.html" aria-current="page">Home</a>
       <a href="research.html">Research</a>
       <a href="about.html">About</a>
       <a href="index.html#contact">Contact</a>
@@ -89,31 +90,32 @@
     </p>
     <p>
       The prevailing view regards the division between field and matter as a convention.
-      My five-paper series, <a href="research.html"><em>The Mechanics of Macroscopic
+      My five-paper series, <a href="research.html#series"><em>The Mechanics of Macroscopic
       Electrodynamics</em></a>, builds the case for the opposite, by treating
       electrodynamics, continuum mechanics and thermodynamics as three descriptions
       of one physical system.
     </p>
   </section>
 
-  <!-- 3. The film -->
-  <section id="film" class="wrap section">
-    <h2>The series in six minutes</h2>
-    <div class="film">
-      <!-- YouTube (unlisted): https://youtu.be/pumveuFKqto -->
-      <div class="yt" data-yt-id="pumveuFKqto" data-thumb="assets/poster/pitch.jpg" data-title="The series in six minutes"></div>
-      <p class="film-meta"><span>6 min · English subtitles</span> <a href="https://youtu.be/pumveuFKqto" rel="noopener">Watch on YouTube ↗</a></p>
-      <p class="film-desc">The open question, and what Papers I–III propose.</p>
-    </div>
-
-    <!-- Two doors: the video series and the paper series, both on the Research page. -->
+  <!-- 3. Into the series: one small door to the six-minute film, then the two series.
+       The films themselves are on videos.html, the papers on papers.html. -->
+  <section id="series" class="wrap section">
+    <h2>The series</h2>
+    <a class="film-door" href="videos.html#the-series">
+      <span class="thumb"><img src="assets/poster/pitch.jpg" alt="" loading="lazy"></span>
+      <span class="txt">
+        <span class="len">6 min film</span>
+        <strong>The series in six minutes</strong>
+        <span>The open question, and what Papers I–III propose.</span>
+      </span>
+    </a>
     <div class="onward">
-      <a href="research.html#videos">
+      <a href="videos.html">
         <span class="len">Films</span>
         <strong>The video series</strong>
         <span>An overview, the question, and one film for each paper.</span>
       </a>
-      <a href="research.html#papers">
+      <a href="papers.html">
         <span class="len">Five papers</span>
         <strong>The paper series</strong>
         <span>Paper I is published in Physical Review Applied. Papers II and III are available as preprints.</span>
@@ -129,13 +131,13 @@
       <img class="portrait" src="assets/photo/bela.jpg" alt="Portrait of Bela Schulte Westhoff" width="480" height="480" loading="lazy">
       <div>
         <p>
-          I studied physical engineering and worked on mechatronic systems, from
+          I studied physical engineering and worked on <a href="applied.html">mechatronic systems</a>, from
           electromagnetic actuators to HVAC control: modelling how fields, mechanics
           and heat couple, designing controllers, and writing the software that runs them.
           Along the way I kept returning to the question above. The literature offers
           several well-argued answers, and I wanted to understand why they differ.
         </p>
-        <p><a href="about.html">Background, engineering projects and publications →</a></p>
+        <p><a href="about.html">Background and publications →</a></p>
       </div>
     </div>
   </section>
@@ -155,6 +157,5 @@
   </div>
 </footer>
 
-<script src="assets/video.js"></script>
 </body>
 </html>
