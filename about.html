@@ -6,6 +6,7 @@
   <title>About · Bela Schulte Westhoff</title>
   <meta name="description" content="Background, engineering projects and publications of Bela Schulte Westhoff.">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/menu.js" defer></script>
   <script>
     // The engineering projects moved to their own page in December 2026: send old links on.
     if (location.hash === "#engineering") location.replace("applied.html");
@@ -18,7 +19,16 @@
     <a class="brand" href="index.html">Bela Schulte Westhoff</a>
     <nav>
       <a href="index.html">Home</a>
-      <a href="research.html">Research</a>
+      <div class="has-sub">
+        <a href="research.html">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Pages inside Research"></button>
+        <div class="sub" id="sub-research">
+          <a class="sub-area" href="research.html#series">The Mechanics of Macroscopic Electrodynamics</a>
+          <a class="sub-item" href="videos.html">Videos</a>
+          <a class="sub-item" href="papers.html">Papers</a>
+          <a class="sub-area" href="applied.html">Applied research</a>
+        </div>
+      </div>
       <a href="about.html" aria-current="page">About</a>
       <a href="index.html#contact">Contact</a>
     </nav>

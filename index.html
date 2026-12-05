@@ -6,6 +6,7 @@
   <title>Bela Schulte Westhoff</title>
   <meta name="description" content="Bela Schulte Westhoff: engineer working between applied multiphysics and its foundations. What energy and momentum do electromagnetic fields carry inside matter?">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/menu.js" defer></script>
 </head>
 <body>
 
@@ -14,7 +15,16 @@
     <a class="brand" href="index.html">Bela Schulte Westhoff</a>
     <nav>
       <a href="index.html" aria-current="page">Home</a>
-      <a href="research.html">Research</a>
+      <div class="has-sub">
+        <a href="research.html">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Pages inside Research"></button>
+        <div class="sub" id="sub-research">
+          <a class="sub-area" href="research.html#series">The Mechanics of Macroscopic Electrodynamics</a>
+          <a class="sub-item" href="videos.html">Videos</a>
+          <a class="sub-item" href="papers.html">Papers</a>
+          <a class="sub-area" href="applied.html">Applied research</a>
+        </div>
+      </div>
       <a href="about.html">About</a>
       <a href="index.html#contact">Contact</a>
     </nav>

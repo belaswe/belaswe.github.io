@@ -6,6 +6,7 @@
   <title>The paper series · The Mechanics of Macroscopic Electrodynamics · Bela Schulte Westhoff</title>
   <meta name="description" content="The five papers of The Mechanics of Macroscopic Electrodynamics: what each asks, what it claims, and where to read it.">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/menu.js" defer></script>
 </head>
 <body>
 
@@ -14,7 +15,16 @@
     <a class="brand" href="index.html">Bela Schulte Westhoff</a>
     <nav>
       <a href="index.html">Home</a>
-      <a href="research.html" aria-current="true">Research</a>
+      <div class="has-sub">
+        <a href="research.html" aria-current="true">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Pages inside Research"></button>
+        <div class="sub" id="sub-research">
+          <a class="sub-area" href="research.html#series">The Mechanics of Macroscopic Electrodynamics</a>
+          <a class="sub-item" href="videos.html">Videos</a>
+          <a class="sub-item" href="papers.html" aria-current="page">Papers</a>
+          <a class="sub-area" href="applied.html">Applied research</a>
+        </div>
+      </div>
       <a href="about.html">About</a>
       <a href="index.html#contact">Contact</a>
     </nav>

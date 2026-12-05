@@ -131,6 +131,49 @@ nav a:hover { color: var(--text); }
 /* Navigation: current page */
 nav a[aria-current] { color: var(--text); border-bottom: 1px solid var(--accent); }
 
+/* Navigation: the pages inside Research open under it, on hover or with the small arrow
+   (assets/menu.js). The list hangs from the lower edge of the header. */
+nav { align-self: stretch; align-items: center; }
+.has-sub { position: relative; align-self: stretch; display: flex; align-items: center; gap: 1px; }
+.sub-toggle {
+  appearance: none; border: 0; background: none; margin: -6px 0; padding: 0;
+  width: 22px; height: 28px; display: grid; place-items: center;
+  color: var(--muted); cursor: pointer;
+}
+.sub-toggle::before {
+  content: ""; width: 6px; height: 6px;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); transition: transform .15s;
+}
+.sub-toggle:hover, .has-sub:hover .sub-toggle, .has-sub.open .sub-toggle { color: var(--text); }
+.has-sub.open .sub-toggle::before { transform: translateY(2px) rotate(-135deg); }
+.sub {
+  display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+  width: max-content; max-width: min(380px, calc(100vw - 32px));
+  padding: 8px 0; background: var(--bg);
+  border: 1px solid var(--line); border-radius: 0 0 var(--radius) var(--radius);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .08);
+}
+.has-sub.open .sub, html:not(.js) .has-sub:focus-within .sub { display: block; }
+@media (hover: hover) { .has-sub:hover .sub { display: block; } }
+nav .sub a { display: block; padding: 7px 18px; font-size: .88rem; line-height: 1.35; color: var(--text); border-bottom: 0; }
+nav .sub a.sub-item { padding-left: 36px; color: var(--muted); }
+nav .sub a.sub-area + a.sub-area, nav .sub a.sub-item + a.sub-area { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
+nav .sub a:hover, nav .sub a:focus-visible { color: var(--accent); background: var(--accent-soft); }
+nav .sub a[aria-current] { color: var(--accent); box-shadow: inset 2px 0 0 var(--accent); }
+@media (max-width: 660px) {
+  /* Narrow screens: the menu takes a line of its own under the name, and the list
+     hangs from the header, in line with the text column */
+  nav { flex-basis: 100%; }
+  .header-inner { position: relative; }
+  .has-sub { position: static; }
+  .sub { left: 16px; transform: none; }
+}
+/* A larger arrow to tap where there is no mouse, and on narrow screens */
+@media (max-width: 660px), (hover: none) {
+  .sub-toggle { width: 32px; height: 36px; }
+}
+
 /* Home: greeting and the question */
 .hero h1 { font-size: clamp(1.6rem, 4.2vw, 2.15rem); font-weight: 600; margin-bottom: .8em; }
 .hero-home { padding-bottom: 0; }
