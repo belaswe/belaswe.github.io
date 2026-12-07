@@ -367,3 +367,9 @@ h2.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
 /* Legal pages */
 .legal { padding-top: 48px; }
 .legal h2 { font-size: 1.15rem; margin-top: 1.6em; border-bottom: none; }
+
+/* Applied research: the key papers of a project, and an extra anchor at its top */
+.project .key-head { margin: 1.2em 0 .3em; color: var(--muted); }
+.key-papers { margin: 0; padding-left: 1.2em; font-size: .9rem; }
+.key-papers li { margin-bottom: .35em; }
+.project .anchor { display: block; height: 0; }

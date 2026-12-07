@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Applied research · Bela Schulte Westhoff</title>
-  <meta name="description" content="Applied research of Bela Schulte Westhoff: control of HVAC heat exchangers, miniaturized electromagnetic linear drives, and actuated tool electrodes for EDM.">
+  <meta name="description" content="Applied research of Bela Schulte Westhoff: control of HVAC heat exchangers, and miniaturized linear drives for a segmented EDM electrode.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/menu.js" defer></script>
 </head>
@@ -51,28 +51,24 @@
     </article>
 
     <article class="project" id="linear-drives">
-      <h2>Miniaturized electromagnetic linear drives</h2>
-      <p class="where">TU Berlin, with J. Maas · 2021–2024</p>
+      <span class="anchor" id="edm"></span>
+      <h2>Miniaturized linear drives for a segmented EDM electrode</h2>
+      <p class="where">TU Berlin, Mechatronic Systems Lab EMK, with J. Maas · DFG project VariSenk4EMD, with the IWF (E. Uhlmann) · 2021–2024</p>
       <p>
-        Design of miniaturized tubular linear motors with permanent-magnetic weight
-        compensation, and their modelling and control with two-phase current excitation.
+        In die-sinking EDM, every shape needs its own tool electrode. Divided into
+        25 segments, each on its own linear drive, the electrode takes its shape
+        from software, and while it cuts, a wave through the segments flushes the
+        debris out of the gap. Each drive has to fit into 5 × 5 mm, travel 30 mm,
+        hold its position to 10 µm and oscillate at 5 Hz: a miniaturized tubular
+        linear motor with permanent-magnetic weight compensation and two-phase
+        current excitation.
       </p>
-      <!-- TODO: 1–2 sentences on own contribution; picture from the Actuators paper (CC BY) -->
-      <p class="meta">
-        Key paper: <a href="https://doi.org/10.3390/act13030107">Design of an Electromagnetic Linear Drive with Permanent Magnetic Weight Compensation</a>,
-        <em>Actuators</em> 13, 107 (2024)
-      </p>
-      <p class="meta">The drive in 3D: <a href="#film-edm">the film on the segmented electrode</a></p>
-    </article>
-
-    <article class="project" id="edm">
-      <h2>Actuated tool electrodes for sinking EDM</h2>
-      <p class="where">TU Berlin, with E. Uhlmann and J. Maas · 2021–2022</p>
       <p>
-        Segmented, actuated tool electrodes for variable shaping in sinking electrical
-        discharge machining: concept and process behaviour.
+        <strong>My part:</strong> the drive, from the first concept to the tested
+        prototype: the magnetic design with passive weight compensation, the
+        two-phase excitation, position sensing with a Hall sensor, modelling and
+        control, and its integration into the electrode.
       </p>
-      <!-- TODO: 1–2 sentences on own contribution; optional picture -->
       <div class="film" id="film-edm">
         <h3>Film: The segmented electrode</h3>
         <!-- YouTube (unlisted): https://youtu.be/Bd4OHsRSBgo -->
@@ -81,6 +77,12 @@
         <p class="film-desc">Twenty-five linear drives of 5 mm form the electrode: the weight compensation, the two-phase drive, a look inside, the measurements, and the wave that flushes the gap. In 3D.</p>
       </div>
       <p class="note"><em>The film is produced with AI-assisted tools for animation and narration. Its content follows the papers.</em></p>
+      <p class="meta key-head">Key papers</p>
+      <ul class="key-papers">
+        <li><a href="https://doi.org/10.3390/act13030107">Design of an Electromagnetic Linear Drive with Permanent Magnetic Weight Compensation</a>, <em>Actuators</em> 13, 107 (2024)</li>
+        <li><a href="https://doi.org/10.1109/AIM46487.2021.9517537">Modeling and Control of Miniaturized Electric Linear Drive with Two-phase Current Excitation</a>, IEEE/ASME AIM 2021</li>
+        <li>Process behaviour of segmented and actuated tool electrodes for variable shaping in sinking EDM, euspen 2022 (with E. Uhlmann et al.)</li>
+      </ul>
     </article>
 
     <p class="next"><a href="about.html#publications">All publications →</a></p>
