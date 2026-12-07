@@ -246,6 +246,7 @@ nav .sub a[aria-current] { color: var(--accent); box-shadow: inset 2px 0 0 var(-
   border: 1px solid var(--line); border-radius: var(--radius); padding: 10px;
 }
 .fig.narrow img { max-width: 460px; }
+.fig.photo img { padding: 0; }
 .fig figcaption { font-size: .85rem; color: var(--muted); margin-top: 7px; }
 
 /* Projects, publications, CV */

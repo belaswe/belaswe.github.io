@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Applied research · Bela Schulte Westhoff</title>
-  <meta name="description" content="Applied research of Bela Schulte Westhoff: control of HVAC heat exchangers, and miniaturized linear drives for a segmented EDM electrode.">
+  <meta name="description" content="Applied research of Bela Schulte Westhoff: miniaturized linear drives for a segmented EDM electrode, and control and fault detection for air-handling units.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/menu.js" defer></script>
 </head>
@@ -39,17 +39,6 @@
   </section>
 
   <section class="wrap projects">
-    <article class="project" id="hvac">
-      <h2>Gain-scheduled control of HVAC heat exchangers</h2>
-      <p class="where">TU Berlin, Hermann-Rietschel-Institut, with K. Tawackolian and M. Kriegel · 2025–2026</p>
-      <p>
-        Non-linear control of heat exchangers in heating, ventilation and air
-        conditioning: valve characterization and system identification as the
-        basis for gain-scheduled controllers.
-      </p>
-      <!-- TODO: 1–2 sentences on own contribution; optional picture -->
-    </article>
-
     <article class="project" id="linear-drives">
       <span class="anchor" id="edm"></span>
       <h2>Miniaturized linear drives for a segmented EDM electrode</h2>
@@ -112,6 +101,50 @@
         <li><a href="https://doi.org/10.1109/AIM46487.2021.9517537">Modeling and Control of Miniaturized Electric Linear Drive with Two-phase Current Excitation</a>, IEEE/ASME AIM 2021</li>
         <li>Process behaviour of segmented and actuated tool electrodes for variable shaping in sinking EDM, euspen 2022 (with E. Uhlmann et al.)</li>
         <li><a href="https://doi.org/10.21203/rs.3.rs-3894039/v1">Segmented and actuated tool electrode for transverse wave flushing in sinking electrical discharge machining (S-EDM)</a>, preprint, Research Square 2024 (with E. Uhlmann et al.)</li>
+      </ul>
+    </article>
+
+    <article class="project" id="hvac">
+      <h2>Control and fault detection for air-handling units</h2>
+      <p class="where">TU Berlin, Hermann-Rietschel-Institut, with K. Tawackolian and M. Kriegel · project RLT-Auto, with TROX · since 2024</p>
+      <p>
+        The heat exchangers in air-handling units are run by PI controllers that
+        are tuned once, at commissioning. Their behaviour changes with the
+        operating point, though: at small valve openings the gain rises steeply,
+        and a controller tuned for full load starts to oscillate. The project
+        identifies valves and heat exchangers on a test rig at several operating
+        points and schedules the controller gains across them; its second part
+        detects faults automatically from the sensor data. Both aim at the same
+        thing: air-handling units that use less energy.
+      </p>
+      <figure class="fig photo">
+        <img src="assets/photo/hvac-rig.jpg" alt="The test rig: a long white TROX air-handling unit under the ventilation ducts, connected by insulated pipes to a row of hydraulic modules with valves and pumps." width="1600" height="1067" loading="lazy">
+        <figcaption>The test rig at the Hermann-Rietschel-Institut: the TROX air-handling unit and its hydraulic modules.</figcaption>
+      </figure>
+      <p>
+        <strong>My part:</strong> the test rig, from the delivered parts to a
+        system in full operation; in the team, the control and the fault detection.
+      </p>
+      <dl class="built">
+        <dt>Test rig</dt>
+        <dd>A TROX air-handling unit: the air is preconditioned like outdoor air,
+          then passes the heater and cooler under test, which are connected
+          hardware-in-the-loop to a hydraulic rig that sets their supply
+          temperatures and flows. I coordinated the construction with TROX,
+          suppliers and contractors: hydraulics, ducts, insulation, electrical
+          installation and commissioning.</dd>
+        <dt>Control</dt>
+        <dd>Identification measurements at several operating points, the
+          gain-scheduling design, and its implementation in Python.</dd>
+        <dt>Fault detection</dt>
+        <dd>Under way: faults are introduced into the rig on purpose and
+          measured, for a data set of real measurements where most work so far
+          relies on synthetic data. The data set is meant to be published.</dd>
+      </dl>
+      <p class="meta key-head">Key papers</p>
+      <ul class="key-papers">
+        <li><a href="https://doi.org/10.26868/29761662.2026.263">Valve Characterization and System Identification for Gain-Scheduled Control in HVAC Heat Exchangers</a>, BauSim 2026 (with K. Tawackolian et al.)</li>
+        <li><a href="https://doi.org/10.1007/978-3-032-10546-2_36">Non-linear Control of HVAC Heat Exchangers with Gain Scheduling</a>, CLIMA 2025 (with K. Tawackolian et al.)</li>
       </ul>
     </article>
 
