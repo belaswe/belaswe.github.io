@@ -147,7 +147,7 @@ nav { align-self: stretch; align-items: center; }
 }
 .sub-toggle:hover, .has-sub:hover .sub-toggle, .has-sub.open .sub-toggle { color: var(--text); }
 .has-sub.open .sub-toggle::before { transform: translateY(2px) rotate(-135deg); }
-.sub {
+nav .sub {
   display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
   width: max-content; max-width: min(380px, calc(100vw - 32px));
   padding: 8px 0; background: var(--bg);
@@ -167,7 +167,7 @@ nav .sub a[aria-current] { color: var(--accent); box-shadow: inset 2px 0 0 var(-
   nav { flex-basis: 100%; }
   .header-inner { position: relative; }
   .has-sub { position: static; }
-  .sub { left: 16px; transform: none; }
+  nav .sub { left: 16px; transform: none; }
 }
 /* A larger arrow to tap where there is no mouse, and on narrow screens */
 @media (max-width: 660px), (hover: none) {
@@ -373,3 +373,15 @@ h2.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
 .key-papers { margin: 0; padding-left: 1.2em; font-size: .9rem; }
 .key-papers li { margin-bottom: .35em; }
 .project .anchor { display: block; height: 0; }
+
+/* Applied research: what I built, one line of labels and text per field */
+.built { display: grid; grid-template-columns: 7.2em 1fr; gap: .55em 1.1em; margin: 0 0 1.8em; font-size: .95rem; }
+.built dt {
+  font-family: var(--sans); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--muted); padding-top: .38em;
+}
+.built dd { margin: 0; }
+@media (max-width: 560px) {
+  .built { grid-template-columns: 1fr; gap: .1em; }
+  .built dt { padding-top: .7em; }
+}
