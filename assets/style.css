@@ -279,6 +279,16 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
   .skills dd { padding-top: 0; }
   .skills .seen { white-space: normal; }
 }
+/* About, "Positions and education": the years small on the left, the entry on the right */
+.cv { margin: 0 0 1em; }
+.cv > div {
+  display: grid; grid-template-columns: 6.2em 1fr; gap: 0 1.2em;
+  padding: .45em 0; border-bottom: 1px solid var(--line);
+}
+.cv > div:last-child { border-bottom: none; }
+.cv dt { font-family: var(--sans); font-size: .8rem; color: var(--muted); padding-top: .22em; white-space: nowrap; }
+.cv dd { margin: 0; font-size: .92rem; line-height: 1.55; }
+@media (max-width: 560px) { .cv > div { grid-template-columns: 1fr; } .cv dt { padding-top: 0; } }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
 .tags li { font-family: var(--sans); font-size: .82rem; border: 1px solid var(--line); padding: 3px 10px; border-radius: var(--radius); }
 
