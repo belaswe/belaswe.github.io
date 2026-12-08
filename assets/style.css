@@ -349,7 +349,7 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
 .hero-about { display: flow-root; }
 .portrait-about { float: right; width: 190px; margin: .4em 0 .8em 28px; }
 .hello { display: flex; align-items: center; gap: 24px; margin-bottom: .8em; }
-.hello h1 { margin-bottom: 0; }
+.hello h1 { margin-bottom: 0; flex: 1; }   /* the greeting on the left, the photo at the right edge */
 .portrait-hello { flex: none; width: 128px; }   /* about three quarters of the four-line greeting */
 @media (max-width: 560px) {
   .portrait-about { float: none; width: 136px; margin: 0 0 1.1em; }
