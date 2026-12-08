@@ -262,6 +262,21 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
 .plain { list-style: none; padding: 0; margin: 0 0 1em; }
 .plain li { padding: 7px 0; border-bottom: 1px solid var(--line); }
 .plain li:last-child { border-bottom: none; }
+/* About, "What I do": skill name left, one line of text right, then where it can be seen */
+.skills { margin: 0 0 1em; }
+.skills > div {
+  display: grid; grid-template-columns: 11em 1fr; gap: .15em 1.2em;
+  padding: .8em 0; border-bottom: 1px solid var(--line);
+}
+.skills > div:last-child { border-bottom: none; }
+.skills dt { grid-row: span 2; font-weight: 600; font-size: .95rem; line-height: 1.4; padding-top: .1em; }
+.skills dd { margin: 0; font-size: .95rem; }
+.skills dd.seen { font-family: var(--sans); font-size: .8rem; color: var(--muted); }
+.skills dd.seen::before { content: "→ "; color: var(--accent); }
+@media (max-width: 560px) {
+  .skills > div { grid-template-columns: 1fr; }
+  .skills dt { grid-row: auto; }
+}
 .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
 .tags li { font-family: var(--sans); font-size: .82rem; border: 1px solid var(--line); padding: 3px 10px; border-radius: var(--radius); }
 

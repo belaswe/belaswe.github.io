@@ -69,23 +69,59 @@
     </p>
   </section>
 
+  <!-- What I do: each skill in one line, with links to where it can be seen on this site.
+       Only facts that the project, paper and film pages already state. -->
+  <section id="skills" class="wrap section">
+    <h2>What I do</h2>
+    <dl class="skills">
+      <div>
+        <dt>Theory and modelling</dt>
+        <dd>Continuum models where electrodynamics, mechanics and thermodynamics meet;
+          single-author papers on the energy and momentum of fields in matter.</dd>
+        <dd class="seen"><a href="papers.html">The paper series</a> · <a href="videos.html">The video series</a></dd>
+      </div>
+      <div>
+        <dt>Electromagnetic actuators</dt>
+        <dd>A tubular linear motor of 5 mm with permanent-magnetic weight compensation:
+          analytical design, FEM, measurement.</dd>
+        <dd class="seen"><a href="applied.html#linear-drives">Linear drives</a> · <a href="#pub-actuators-2024"><em>Actuators</em> (2024)</a></dd>
+      </div>
+      <div>
+        <dt>Control engineering</dt>
+        <dd>Cascade control with a state controller, observer and 20 kHz current loops;
+          system identification and gain scheduling for HVAC heat exchangers.</dd>
+        <dd class="seen"><a href="applied.html#linear-drives">Linear drives</a> · <a href="applied.html#hvac">Air-handling control</a></dd>
+      </div>
+      <div>
+        <dt>Electronics and software</dt>
+        <dd>Five boards of my own design with STM32 firmware for 25 drives; real-time
+          control on dSPACE with MATLAB/Simulink; gain-scheduled control in Python.</dd>
+        <dd class="seen"><a href="applied.html#linear-drives">Linear drives</a> · <a href="applied.html#hvac">Air-handling control</a></dd>
+      </div>
+      <div>
+        <dt>Experiments and test rigs</dt>
+        <dd>A full-scale air-handling test rig, from the delivered parts to operation;
+          EDM experiments with the IWF.</dd>
+        <dd class="seen"><a href="applied.html#test-rig">The test rig</a> · <a href="applied.html#film-edm">The segmented electrode (film)</a></dd>
+      </div>
+      <div>
+        <dt>Science communication</dt>
+        <dd>A film series on the papers' arguments, made with AI-assisted tools for
+          animation and narration.</dd>
+        <dd class="seen"><a href="videos.html">The video series</a></dd>
+      </div>
+    </dl>
+  </section>
+
   <section id="background" class="wrap section">
-    <h2>Background</h2>
-    <!-- TODO: years and position titles; degree, university and years; tools and programming languages. -->
+    <h2>Positions and education</h2>
+    <!-- TODO: years and position titles; degree, university and years. Later perhaps one line of tools
+         (Python, MATLAB/Simulink, dSPACE, ...: FEM and circuit-board programs to be named by the user). -->
     <ul class="plain">
       <li><strong>The Mechanics of Macroscopic Electrodynamics</strong>: independent research, five-paper series. <a href="research.html#series">More</a></li>
       <li><strong>TU Berlin, Hermann-Rietschel-Institut</strong>: control and fault detection for air-handling units, project RLT-Auto. <a href="applied.html#hvac">More</a></li>
       <li><strong>TU Berlin, EMK</strong>: miniaturized linear drives for a segmented EDM electrode. <a href="applied.html#linear-drives">More</a></li>
       <li><strong>Studies</strong>: physical engineering.</li>
-    </ul>
-    <ul class="tags">
-      <li>Multiphysics modelling</li>
-      <li>Electromagnetic actuators</li>
-      <li>Control engineering</li>
-      <li>System identification</li>
-      <li>Continuum mechanics</li>
-      <li>Thermodynamics</li>
-      <li>Application software</li>
     </ul>
   </section>
 
@@ -115,7 +151,7 @@
 
     <h3 class="sub">Engineering: journal articles and preprints</h3>
     <ol class="pubs" start="4">
-      <li>
+      <li id="pub-actuators-2024">
         B. Schulte Westhoff, J. Maas.
         Design of an Electromagnetic Linear Drive with Permanent Magnetic Weight Compensation.
         <span class="venue"><em>Actuators</em> 13(3), 107 (2024). <a href="https://doi.org/10.3390/act13030107">doi:10.3390/act13030107</a></span>
