@@ -182,17 +182,6 @@ nav .sub a[aria-current] { color: var(--accent); box-shadow: inset 2px 0 0 var(-
   border-left: 3px solid var(--accent); padding: .15em 0 .15em .9em; margin: 1.1em 0 1.5em;
 }
 
-/* Home: a small link to the six-minute film, directly under the question */
-.watch { margin: -.55em 0 1.6em; font-family: var(--sans); font-size: .9rem; }
-.watch a { display: inline-flex; align-items: center; gap: .6em; text-decoration: none; font-weight: 600; }
-.watch a:hover, .watch a:focus-visible { text-decoration: underline; }
-.watch .play { flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: var(--accent); position: relative; }
-.watch .play::after {
-  content: ""; position: absolute; left: 55%; top: 50%; transform: translate(-50%, -50%);
-  border-style: solid; border-width: .36em 0 .36em .6em; border-color: transparent transparent transparent var(--bg);
-}
-.watch .kind { font-weight: 400; color: var(--muted); }
-
 /* Formulas written in plain HTML (no external maths library) */
 .math { font-family: Cambria, "STIX Two Text", "Times New Roman", Times, serif; font-style: normal; }
 .math b { font-weight: 700; }
@@ -210,16 +199,25 @@ nav .sub a[aria-current] { color: var(--accent); box-shadow: inset 2px 0 0 var(-
 .tensors tbody th { font-weight: 600; white-space: normal; }
 .tensors tbody th small { display: block; font-weight: 400; font-style: italic; color: var(--muted); font-size: .82rem; }
 .tensors tbody tr:last-child th, .tensors tbody tr:last-child td { border-bottom-color: var(--text); }
+/* Narrow screens: the column heads become one line of legend, and each formulation a block of four
+   short equations, two by two, so that all four formulations fit on one phone screen. */
+.tensors .sym { display: none; }
 @media (max-width: 720px) {
-  .tensors thead { display: none; }
-  .tensors tbody tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .tensors, .tensors thead, .tensors tbody { display: block; }
+  .tensors thead tr { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; padding-bottom: 10px; border-bottom: 1px solid var(--text); }
+  .tensors thead th { display: block; border: 0; padding: 0; white-space: nowrap; }
+  .tensors thead th:first-child { display: none; }
+  .tensors thead .math { display: inline; margin-left: .3em; }
+  .tensors tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; padding: 11px 0; border-bottom: 1px solid var(--line); }
   .tensors tbody tr:last-child { border-bottom-color: var(--text); }
-  .tensors tbody th, .tensors tbody td { display: block; border: 0; padding: 2px 0; white-space: normal; }
+  .tensors tbody th, .tensors tbody td { display: block; border: 0; padding: 0; white-space: normal; }
+  .tensors tbody th { grid-column: 1 / -1; margin-bottom: 1px; }
   .tensors tbody th small { display: inline; margin-left: .4em; }
-  .tensors tbody td::before {
-    content: attr(data-label); display: inline-block; width: 10.5em;
-    font-family: var(--sans); font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted);
-  }
+  .tensors .sym { display: inline; }
+}
+@media (max-width: 350px) {
+  .tensors td.math { font-size: .9rem; }
+  .tensors thead tr, .tensors tbody tr { column-gap: 8px; }
 }
 
 /* Film block: one large player, a line with length and YouTube link, a description */
