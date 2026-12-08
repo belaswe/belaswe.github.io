@@ -294,20 +294,20 @@ h3.sub { font-size: 1rem; margin-top: 1.6em; color: var(--muted); font-style: it
 .onward strong::after { content: " →"; color: var(--accent); font-weight: 400; }
 .onward span:last-child { display: block; color: var(--muted); font-size: .92rem; }
 
-/* Portrait: beside the story on About, small in Home's "About me" */
+/* Portrait: beside the story on About, small beside the greeting on Home */
 .portrait {
   display: block; width: 100%; height: auto;
   border: 1px solid var(--line); border-radius: var(--radius);
 }
 .hero-about { display: flow-root; }
 .portrait-about { float: right; width: 190px; margin: .4em 0 .8em 28px; }
-.about-teaser { display: grid; grid-template-columns: 116px 1fr; gap: 22px; align-items: start; }
-.about-teaser .portrait { margin-top: .4em; }
-.about-teaser p:last-child { margin-bottom: 0; }
+.hello { display: flex; align-items: center; gap: 24px; margin-bottom: .8em; }
+.hello h1 { margin-bottom: 0; }
+.portrait-hello { flex: none; width: 128px; }   /* about three quarters of the four-line greeting */
 @media (max-width: 560px) {
   .portrait-about { float: none; width: 136px; margin: 0 0 1.1em; }
-  .about-teaser { display: flow-root; }
-  .about-teaser .portrait { float: left; width: 92px; margin: .4em 16px .3em 0; }
+  .hello { gap: 16px; }
+  .portrait-hello { width: 76px; }
 }
 
 /* Path line on the pages inside Research: where this page sits */
