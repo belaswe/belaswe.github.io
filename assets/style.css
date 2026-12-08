@@ -215,6 +215,8 @@ nav .sub a[aria-current] { color: var(--accent); box-shadow: inset 2px 0 0 var(-
 .film { margin: 0 0 2.4em; }
 .film:last-of-type { margin-bottom: 1.6em; }
 .film h3 { margin-bottom: .55em; }
+.film-part + .film-part { margin-top: 1.8em; }
+.film-part h3 { font-size: 1rem; font-weight: 400; font-style: italic; margin-bottom: .45em; }
 .film .yt { margin-bottom: 8px; }
 .film-meta {
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px;
