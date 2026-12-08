@@ -59,13 +59,23 @@
       I studied physical engineering and worked on <a href="applied.html">mechatronic systems</a>, from
       electromagnetic actuators to HVAC control: modelling how fields, mechanics
       and heat couple, designing controllers, and writing the software that runs them.
-      Along the way I kept returning to a question that macroscopic electrodynamics
-      still answers in competing ways: what energy and momentum do electromagnetic
-      fields carry inside matter, and how do they act on it? The literature offers
-      several well-argued answers, and I wanted to understand why they differ.
-      Following that question led to a five-paper series,
+    </p>
+    <!-- The path to the series, in the user's account of 2026-12-08: the question arose at the EMK linear
+         drive's permanent-magnetic weight compensation (around 2021); the Feynman Lectures (Vol. II) left it
+         open for them; the energy and force routes did not fit together. Nothing here about a PhD. -->
+    <p>
+      My research question came out of that work. Around 2021 I was designing a
+      <a href="applied.html#linear-drives">linear drive</a> whose weight is carried by permanent magnets.
+      Energy methods gave me the total force, but not where inside the material it
+      acts, or what drives it there. The textbooks I turned to, the Feynman Lectures
+      among them, did not settle it for me, and I could not make the route through
+      energy and the route through force fit together. Looking for the reason led from
+      magnets to a question that macroscopic electrodynamics still answers in competing
+      ways: what energy and momentum do electromagnetic fields carry inside matter, and
+      how do they act on it? Following it led to a five-paper series,
       <a href="research.html#series"><em>The Mechanics of Macroscopic Electrodynamics</em></a>,
-      my attempt at an answer.
+      my attempt at an answer. It begins with dielectrics; the magnetic case, where it
+      started for me, follows in <a href="papers.html#paper-4">Papers IV and V</a>.
     </p>
   </section>
 
@@ -76,14 +86,23 @@
     <h2>What I do</h2>
     <dl class="skills">
       <div>
-        <dt>Theory and modelling</dt>
-        <dd>Continuum models where electrodynamics, mechanics and thermodynamics meet;
-          single-author papers on the energy and momentum of fields in matter. <span class="seen"><a href="papers.html">The paper series</a> · <a href="videos.html">The video series</a></span></dd>
+        <dt>Foundations of multiphysics</dt>
+        <dd>A single-author series of five papers on the energy and momentum of
+          electromagnetic fields in matter, a question open since Minkowski (1908) and
+          Abraham (1909); at its heart, the link between force and work across
+          electrodynamics, mechanics and thermodynamics. <span class="seen"><a href="papers.html">The paper series</a> · <a href="videos.html">The video series</a></span></dd>
       </div>
       <div>
         <dt>Electromagnetic actuators</dt>
         <dd>A tubular linear motor of 5 mm with permanent-magnetic weight compensation:
           analytical design, FEM, measurement. <span class="seen"><a href="applied.html#linear-drives">Linear drives</a> · <a href="#pub-actuators-2024"><em>Actuators</em> (2024)</a></span></dd>
+      </div>
+      <!-- COMSOL model of the drive was coupled (magnetic, thermal, mechanical): the user, 2026-12-08. -->
+      <div>
+        <dt>Multiphysics simulation</dt>
+        <dd>Coupled magnetic, thermal and mechanical FEM of the linear drive in COMSOL;
+          co-simulation of a circuit breaker's closing in Simulink, ANSYS Maxwell and ADAMS;
+          numerics and simulation as a focus of my M.Sc. <span class="seen"><a href="applied.html#linear-drives">Linear drives</a> · <a href="#pos-abb">ABB internship</a></span></dd>
       </div>
       <div>
         <dt>Control engineering</dt>
@@ -118,23 +137,24 @@
     <!-- From the CV (2023), kept short on purpose (decided 2026-12-08): no grades, no school, no tutoring
          jobs, no private data. EMK from September 2020 per the CV; its end year 2024 = the start at the HRI. -->
     <h3 class="sub">Positions</h3>
+    <!-- The series first: the user's main line of work, since about 2021 (their account, 2026-12-08). -->
     <dl class="cv">
+      <div>
+        <dt>since 2021</dt>
+        <dd><strong>The Mechanics of Macroscopic Electrodynamics</strong>: independent research,
+          five-paper series. <a href="research.html#series">More</a></dd>
+      </div>
       <div>
         <dt>since 2024</dt>
         <dd><strong>TU Berlin, Hermann-Rietschel-Institut</strong>, research associate: control and fault
           detection for air-handling units, project RLT-Auto. <a href="applied.html#hvac">More</a></dd>
       </div>
       <div>
-        <dt>alongside</dt>
-        <dd><strong>The Mechanics of Macroscopic Electrodynamics</strong>: independent research,
-          five-paper series. <a href="research.html#series">More</a></dd>
-      </div>
-      <div>
         <dt>2020–2024</dt>
         <dd><strong>TU Berlin, Mechatronic Systems Lab EMK</strong>, research associate: miniaturized
           linear drives for a segmented EDM electrode. <a href="applied.html#linear-drives">More</a></dd>
       </div>
-      <div>
+      <div id="pos-abb">
         <dt>2018</dt>
         <dd><strong>ABB Corporate Research, Ladenburg</strong>, internship: co-simulation of the closing
           of an electromagnetic circuit breaker in Simulink, ANSYS Maxwell and ADAMS.</dd>
